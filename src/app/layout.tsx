@@ -6,6 +6,7 @@ import { ServiceWorkerRegister } from "@/components/pwa/service-worker-register"
 import { Space_Grotesk } from "next/font/google";
 import { LanguageProvider } from "@/components/ui/language-context";
 import { GlobalTranslator } from "@/components/ui/global-translator";
+import { AreaTheme } from "@/components/ui/area-theme";
 
 const font = Space_Grotesk({
   subsets: ["latin"],
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en-GB" className={font.variable}>
       <body className="bg-background text-foreground">
+        <AreaTheme />
         <LanguageProvider>
           <GlobalTranslator />
           <ServiceWorkerRegister />
