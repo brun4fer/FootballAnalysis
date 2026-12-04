@@ -46,6 +46,13 @@ body {
   overflow-x: hidden;
 }
 
+html[data-area="our-team"] body {
+  background: radial-gradient(circle at 20% 20%, hsla(158, 77%, 25%, 0.25), transparent 25%),
+    radial-gradient(circle at 78% 12%, hsla(165, 80%, 22%, 0.2), transparent 22%),
+    radial-gradient(circle at 48% 80%, hsla(158, 40%, 20%, 0.2), transparent 30%),
+    hsl(var(--background));
+}
+
 body::before {
   content: "";
   position: fixed;

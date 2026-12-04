@@ -161,7 +161,7 @@ const MAP_CARD_CONTENT_CLASS = "min-h-[300px] w-full px-0 py-0";
 const MAP_WRAPPER_CLASS =
   "relative overflow-hidden rounded-2xl border border-border/70 bg-[#0c1322] p-4 shadow-[0_20px_80px_rgba(0,0,0,0.35)]";
 const MAP_SVG_CLASS = "w-full aspect-[3/2]";
-const ACTION_BAR_COLOR = "rgba(34,211,238,0.72)";
+const ACTION_BAR_COLOR = "hsl(var(--primary) / 0.72)";
 const ZERO_ACTION_BAR_BG_CLASS = "bg-muted/20";
 
 type RecoveryGridVariant = "defensive" | "offensive";
@@ -490,9 +490,9 @@ function FieldPinMap({
         <path d="M100 33a9 9 0 0 1 0 14" fill="none" stroke="rgba(148,163,184,0.4)" strokeWidth="0.8" />
         {attackDirection === "mixed" ? (
           <>
-            <line x1="46" y1="74" x2="74" y2="74" stroke="#22d3ee" strokeWidth="1" />
-            <path d="M46 71.8L40 74L46 76.2ZM74 71.8L80 74L74 76.2Z" fill="#22d3ee" />
-            <text x="60" y="72" textAnchor="middle" fill="#67e8f9" fontSize="3">MIXED</text>
+            <line x1="46" y1="74" x2="74" y2="74" stroke="hsl(var(--primary))" strokeWidth="1" />
+            <path d="M46 71.8L40 74L46 76.2ZM74 71.8L80 74L74 76.2Z" fill="hsl(var(--primary))" />
+            <text x="60" y="72" textAnchor="middle" fill="hsl(var(--primary))" fontSize="3">MIXED</text>
           </>
         ) : (
           <>
@@ -501,11 +501,11 @@ function FieldPinMap({
               y1="74"
               x2={attackDirection === "left_to_right" ? 70 : 50}
               y2="74"
-              stroke="#22d3ee"
+              stroke="hsl(var(--primary))"
               strokeWidth="1"
             />
-            <path d={attackDirection === "left_to_right" ? "M70 71.8L76 74L70 76.2Z" : "M50 71.8L44 74L50 76.2Z"} fill="#22d3ee" />
-            <text x="60" y="72" textAnchor="middle" fill="#67e8f9" fontSize="3">ATTACK</text>
+            <path d={attackDirection === "left_to_right" ? "M70 71.8L76 74L70 76.2Z" : "M50 71.8L44 74L50 76.2Z"} fill="hsl(var(--primary))" />
+            <text x="60" y="72" textAnchor="middle" fill="hsl(var(--primary))" fontSize="3">ATTACK</text>
           </>
         )}
         {pins.map((pin, idx) => (
@@ -626,7 +626,7 @@ function TransitionRecoveryCard({ row }: { row: RecoverySpaceBreakdown }) {
               height="60"
               rx="4"
               fill="rgba(6,24,40,0.72)"
-              stroke="rgba(34,211,238,0.25)"
+              stroke="hsl(var(--primary) / 0.25)"
               strokeWidth="0.8"
             />
             <line
@@ -648,9 +648,9 @@ function TransitionRecoveryCard({ row }: { row: RecoverySpaceBreakdown }) {
               const goalsInZone = zoneStats?.goals ?? 0;
               const intensity = maxZoneGoals > 0 ? goalsInZone / maxZoneGoals : 0;
               const fillAlpha = goalsInZone > 0 ? 0.16 + intensity * 0.5 : 0.03;
-              const fillColor = `rgba(34,211,238,${fillAlpha.toFixed(2)})`;
+              const fillColor = `hsl(var(--primary) / ${fillAlpha.toFixed(2)})`;
               const strokeColor =
-                goalsInZone > 0 ? "rgba(34,211,238,0.95)" : "rgba(226,232,240,0.45)";
+                goalsInZone > 0 ? "hsl(var(--primary) / 0.95)" : "rgba(226,232,240,0.45)";
               return (
                 <g key={`${row.subMomentId}-${zone.id}`}>
                   <rect

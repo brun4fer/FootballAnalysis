@@ -278,7 +278,7 @@ function StepIndicator({ current, steps }: { current: StepId; steps: readonly { 
                 isActive
 
 
-                  ? "border-primary bg-primary/20 text-white shadow-[0_0_20px_rgba(34,211,238,0.35)]"
+                  ? "border-primary bg-primary/20 text-white shadow-[0_0_20px_hsl(var(--primary)/0.35)]"
 
 
                   : isDone
@@ -416,7 +416,7 @@ function RecoverySpaceGrid({
       <InteractiveMapFrame>
         <svg viewBox="0 0 120 80" className={cn(mapSvgClass, readOnly ? "cursor-default" : "cursor-pointer")}>
           <rect x="4" y="6" width="112" height="68" rx="6" fill="#0b172a" stroke="#1e293b" strokeWidth="1.2" />
-          <rect x="8" y="10" width="104" height="60" rx="4" fill="rgba(6,24,40,0.72)" stroke="rgba(34,211,238,0.25)" strokeWidth="0.8" />
+          <rect x="8" y="10" width="104" height="60" rx="4" fill="rgba(6,24,40,0.72)" stroke="hsl(var(--primary) / 0.25)" strokeWidth="0.8" />
           <line x1="60" y1="10" x2="60" y2="70" stroke="rgba(226,232,240,0.35)" strokeWidth="0.8" strokeDasharray="3 3" />
           <rect x="8" y="22" width="16" height="36" fill="none" stroke="rgba(226,232,240,0.4)" strokeWidth="0.8" />
           <rect x="8" y="29" width="7" height="22" fill="none" stroke="rgba(226,232,240,0.4)" strokeWidth="0.8" />
@@ -427,14 +427,14 @@ function RecoverySpaceGrid({
             y1="75"
             x2={attackDirection === "left_to_right" ? 70 : 50}
             y2="75"
-            stroke="#22d3ee"
+            stroke="hsl(var(--primary))"
             strokeWidth="1.2"
           />
           <path
             d={attackDirection === "left_to_right" ? "M70 72.8L76 75L70 77.2Z" : "M50 72.8L44 75L50 77.2Z"}
-            fill="#22d3ee"
+            fill="hsl(var(--primary))"
           />
-          <text x="60" y="73" textAnchor="middle" fill="#67e8f9" fontSize="3.2" fontWeight="700">ATTACK</text>
+          <text x="60" y="73" textAnchor="middle" fill="hsl(var(--primary))" fontSize="3.2" fontWeight="700">ATTACK</text>
           {inertOverlay}
 
           {zones.map((zone) => {
@@ -452,8 +452,8 @@ function RecoverySpaceGrid({
                   y={zone.y}
                   width={zone.width}
                   height={zone.height}
-                  fill={selected ? "rgba(34, 211, 238, 0.3)" : "rgba(15,23,42,0.04)"}
-                  stroke={selected ? "rgba(34,211,238,0.95)" : "rgba(226,232,240,0.45)"}
+                  fill={selected ? "hsl(var(--primary) /  0.3)" : "rgba(15,23,42,0.04)"}
+                  stroke={selected ? "hsl(var(--primary) / 0.95)" : "rgba(226,232,240,0.45)"}
                   strokeWidth={selected ? 1.2 : 0.7}
                 />
                 <text
@@ -761,7 +761,7 @@ function PitchPinpoint({
 
           <defs>
             <marker id={attackArrowId} markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
-              <path d="M0,0 L6,3 L0,6 Z" fill="#22d3ee" />
+              <path d="M0,0 L6,3 L0,6 Z" fill="hsl(var(--primary))" />
             </marker>
           </defs>
 
@@ -776,11 +776,11 @@ function PitchPinpoint({
             y1="75"
             x2={attackDirection === "left_to_right" ? 75 : 45}
             y2="75"
-            stroke="#22d3ee"
+            stroke="hsl(var(--primary))"
             strokeWidth="1.2"
             markerEnd={`url(#${attackArrowId})`}
           />
-          <text x="60" y="73" textAnchor="middle" fill="#67e8f9" fontSize="3.2" fontWeight="700">ATTACK</text>
+          <text x="60" y="73" textAnchor="middle" fill="hsl(var(--primary))" fontSize="3.2" fontWeight="700">ATTACK</text>
 
 
           <line x1="60" y1="10" x2="60" y2="70" stroke="rgba(148,163,184,0.35)" strokeWidth="0.8" strokeDasharray="3 3" />
