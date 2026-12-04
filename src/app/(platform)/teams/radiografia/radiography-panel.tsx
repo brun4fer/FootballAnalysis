@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -259,7 +259,7 @@ function TopPlayersCard({
     <Card
       className={cn(
         "h-full bg-[#0c1220]/70",
-        onClick && "cursor-pointer transition hover:border-cyan-400/50 hover:bg-[#0c1220]/90"
+        onClick && "cursor-pointer transition hover:border-primary/50 hover:bg-[#0c1220]/90"
       )}
       role={onClick ? "button" : undefined}
       tabIndex={onClick ? 0 : undefined}
@@ -330,7 +330,7 @@ function TopMetricCard({
     <Card
       className={cn(
         "bg-[#0c1420]/70 border border-border/60",
-        onClick && "cursor-pointer transition hover:border-cyan-400/50 hover:bg-[#0c1420]/90"
+        onClick && "cursor-pointer transition hover:border-primary/50 hover:bg-[#0c1420]/90"
       )}
       role={onClick ? "button" : undefined}
       tabIndex={onClick ? 0 : undefined}
@@ -388,7 +388,7 @@ function ReferencePlayersCard({ rows }: { rows: PlayerRow[] }) {
                   {row.name}
                 </span>
               </div>
-              <div className="min-w-[56px] shrink-0 pl-2 text-right text-sm font-semibold text-cyan-200">
+              <div className="min-w-[56px] shrink-0 pl-2 text-right text-sm font-semibold text-primary">
                 {row.references ?? 0} R
               </div>
             </div>
@@ -1176,7 +1176,7 @@ export default function RadiographyPanel({
               </div>
               {isTransitionMomentFilter ? (
                 <div className="space-y-3">
-                  <div className="text-xs uppercase tracking-[0.2em] text-cyan-200/80">
+                  <div className="text-xs uppercase tracking-[0.2em] text-primary/80">
                     Recovery Areas
                   </div>
                   {transitionRecoveryBreakdown.length > 0 ? (
@@ -1198,7 +1198,7 @@ export default function RadiographyPanel({
                 </div>
               ) : (
                 <div className="space-y-3">
-                  <div className="text-xs uppercase tracking-[0.2em] text-cyan-200/80">
+                  <div className="text-xs uppercase tracking-[0.2em] text-primary/80">
                     Actions por Sub-phase
                   </div>
                   {subMomentActionBreakdown.length > 0 ? (
@@ -1304,7 +1304,7 @@ export default function RadiographyPanel({
                             {selectedVideoGoal?.assistName ? ` · Assist: ${selectedVideoGoal.assistName}` : ""}
                           </div>
                         </div>
-                        <div className="text-xs text-cyan-200">
+                        <div className="text-xs text-primary">
                           {selectedVideoGoal?.attackDirection === "right_to_left" ? `← ${t("Right to left")}` : `${t("Left to right")} →`}
                         </div>
                       </div>
@@ -1328,17 +1328,17 @@ export default function RadiographyPanel({
                           className={cn(
                             "w-full rounded-xl border p-3 text-left transition",
                             goal.id === selectedVideoGoal?.id
-                              ? "border-cyan-300/60 bg-cyan-400/10"
-                              : "border-border/60 bg-slate-950/30 hover:border-cyan-300/30"
+                              ? "border-primary/60 bg-primary/10"
+                              : "border-border/60 bg-slate-950/30 hover:border-primary/30"
                           )}
                         >
                           <button type="button" className="w-full text-left" onClick={() => setSelectedVideoGoalId(goal.id)}>
                             <div className="flex items-center justify-between gap-2">
                               <span className="truncate text-sm font-semibold text-white">{goal.scorerName}</span>
-                              <span className="text-xs text-cyan-100">{goal.minute}&apos;</span>
+                              <span className="text-xs text-primary">{goal.minute}&apos;</span>
                             </div>
                             <div className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
-                              {goal.hasVideo ? <Video className="h-3.5 w-3.5 text-cyan-300" /> : <PlayCircle className="h-3.5 w-3.5 opacity-40" />}
+                              {goal.hasVideo ? <Video className="h-3.5 w-3.5 text-primary" /> : <PlayCircle className="h-3.5 w-3.5 opacity-40" />}
                               <span>vs {goal.opponentName ?? "—"}</span>
                             </div>
                             <div className="mt-1 text-[11px] text-muted-foreground">
@@ -1348,7 +1348,7 @@ export default function RadiographyPanel({
                           </button>
                           <Link
                             href={`/stats/goal/${goal.id}`}
-                            className="mt-2 inline-flex items-center gap-1 text-[11px] font-medium text-cyan-200 hover:text-cyan-100"
+                            className="mt-2 inline-flex items-center gap-1 text-[11px] font-medium text-primary hover:text-primary"
                           >
                             <ExternalLink className="h-3 w-3" /> {t("View details")}
                           </Link>

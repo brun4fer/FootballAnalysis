@@ -27,7 +27,7 @@ export default async function RegisterPage({ searchParams }: { searchParams: { e
         <div className="flex items-center gap-3">
           <Image src="/icon-192.png" alt="" width={48} height={48} className="rounded-xl" priority />
           <div>
-            <p className="text-xs uppercase tracking-[0.22em] text-cyan-300">AP Football</p>
+            <p className="text-xs uppercase tracking-[0.22em] text-primary">AP Football</p>
             <h1 className="text-xl font-semibold">Create account</h1>
           </div>
         </div>
@@ -63,7 +63,7 @@ export default async function RegisterPage({ searchParams }: { searchParams: { e
         </button>
         <p className="text-center text-sm text-muted-foreground">
           Already have an account?{" "}
-          <Link href="/login" className="font-semibold text-cyan-300 hover:text-cyan-200">
+          <Link href="/login" className="font-semibold text-primary hover:text-primary">
             Sign in
           </Link>
         </p>

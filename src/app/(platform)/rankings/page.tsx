@@ -80,7 +80,7 @@ function RankingCard({
     <Card
       className={cn(
         "h-full bg-[#0b1220]/70",
-        onClick && "cursor-pointer transition hover:border-cyan-400/50 hover:bg-[#0b1220]/90"
+        onClick && "cursor-pointer transition hover:border-primary/50 hover:bg-[#0b1220]/90"
       )}
       role={onClick ? "button" : undefined}
       tabIndex={onClick ? 0 : undefined}
@@ -160,7 +160,7 @@ function TopPlayersCard({
     <Card
       className={cn(
         "h-full bg-[#0b1220]/70",
-        onClick && "cursor-pointer transition hover:border-cyan-400/50 hover:bg-[#0b1220]/90"
+        onClick && "cursor-pointer transition hover:border-primary/50 hover:bg-[#0b1220]/90"
       )}
       role={onClick ? "button" : undefined}
       tabIndex={onClick ? 0 : undefined}
@@ -249,13 +249,13 @@ function ComparisonStat({
         </div>
         <div className="flex items-center justify-between text-sm text-muted-foreground pt-1">
           <div className="flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-cyan-400" />
+            <span className="h-2 w-2 rounded-full bg-primary" />
             <span className="text-white">{nameB}</span>
           </div>
           <span className="text-white font-semibold">{valueB}</span>
         </div>
         <div className="h-2 rounded-full bg-slate-800">
-          <div className="h-2 rounded-full bg-cyan-400" style={{ width: `${pctB}%` }} />
+          <div className="h-2 rounded-full bg-primary" style={{ width: `${pctB}%` }} />
         </div>
       </CardContent>
     </Card>
@@ -468,7 +468,7 @@ export default function RankingsPage() {
                   </CardContent>
                 </Card>
                 <Card
-                  className="bg-gradient-to-br from-emerald-500/15 via-emerald-500/10 to-cyan-500/10 cursor-pointer transition hover:border-cyan-400/50 hover:bg-emerald-500/20"
+                  className="bg-gradient-to-br from-emerald-500/15 via-emerald-500/10 to-primary/10 cursor-pointer transition hover:border-primary/50 hover:bg-emerald-500/20"
                   role="button"
                   tabIndex={0}
                   onClick={() => openRankingModal("1. Total Goals", rankingsQuery.data.totalGoals, "goals", "goal", "goals")}
@@ -491,7 +491,7 @@ export default function RankingsPage() {
                   </CardContent>
                 </Card>
                 <Card
-                  className="bg-gradient-to-br from-indigo-500/15 via-slate-500/10 to-indigo-500/5 cursor-pointer transition hover:border-cyan-400/50 hover:bg-indigo-500/20"
+                  className="bg-gradient-to-br from-indigo-500/15 via-slate-500/10 to-indigo-500/5 cursor-pointer transition hover:border-primary/50 hover:bg-indigo-500/20"
                   role="button"
                   tabIndex={0}
                   onClick={() =>
@@ -516,7 +516,7 @@ export default function RankingsPage() {
                   </CardContent>
                 </Card>
                 <Card
-                  className="bg-gradient-to-br from-amber-500/15 via-orange-500/10 to-amber-500/5 cursor-pointer transition hover:border-cyan-400/50 hover:bg-amber-500/20"
+                  className="bg-gradient-to-br from-amber-500/15 via-orange-500/10 to-amber-500/5 cursor-pointer transition hover:border-primary/50 hover:bg-amber-500/20"
                   role="button"
                   tabIndex={0}
                   onClick={() => openRankingModal("3. Goals in Transition", rankingsQuery.data.transition, "goals", "goal", "goals")}

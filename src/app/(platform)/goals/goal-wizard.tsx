@@ -253,8 +253,8 @@ function StepIndicator({ current, steps }: { current: StepId; steps: readonly { 
   return (
 
     <div className="overflow-x-auto pb-1">
-      <div className="relative inline-flex min-w-max items-center gap-2 rounded-2xl border border-border/60 bg-gradient-to-r from-cyan-500/10 via-emerald-500/5 to-transparent px-3 py-2 sm:px-4 sm:py-3">
-        <div className="absolute inset-x-0 top-1 h-[2px] bg-gradient-to-r from-cyan-500/50 via-emerald-400/50 to-transparent" />
+      <div className="relative inline-flex min-w-max items-center gap-2 rounded-2xl border border-border/60 bg-gradient-to-r from-primary/10 via-emerald-500/5 to-transparent px-3 py-2 sm:px-4 sm:py-3">
+        <div className="absolute inset-x-0 top-1 h-[2px] bg-gradient-to-r from-primary/50 via-emerald-400/50 to-transparent" />
 
         {steps.map((step, idx) => {
 
@@ -278,7 +278,7 @@ function StepIndicator({ current, steps }: { current: StepId; steps: readonly { 
                 isActive
 
 
-                  ? "border-cyan-400 bg-cyan-400/20 text-white shadow-[0_0_20px_rgba(34,211,238,0.35)]"
+                  ? "border-primary bg-primary/20 text-white shadow-[0_0_20px_rgba(34,211,238,0.35)]"
 
 
                   : isDone
@@ -472,7 +472,7 @@ function RecoverySpaceGrid({
       </InteractiveMapFrame>
       {showHelperText && (
         <p className="text-xs text-muted-foreground">
-          Select an area to save to <code className="font-mono text-cyan-300">attacking_space_id</code>.
+          Select an area to save to <code className="font-mono text-primary">attacking_space_id</code>.
         </p>
       )}
     </div>
@@ -907,7 +907,7 @@ function CreateItemModal({
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4">
 
 
-      <div className="w-full max-w-md rounded-2xl border border-border/70 bg-[#0c1527] p-5 shadow-2xl shadow-cyan-500/15">
+      <div className="w-full max-w-md rounded-2xl border border-border/70 bg-[#0c1527] p-5 shadow-2xl shadow-primary/15">
 
 
         <div className="text-lg font-semibold text-white">{title}</div>
@@ -2378,7 +2378,7 @@ const filteredChampionships = useMemo(() => {
               <div className="text-xs text-muted-foreground">
 
 
-                Need to create a season? <a href="/manage/config" className="text-cyan-300 underline">Open Settings</a>
+                Need to create a season? <a href="/manage/config" className="text-primary underline">Open Settings</a>
 
 
               </div>
@@ -2490,7 +2490,7 @@ const filteredChampionships = useMemo(() => {
               <div className="text-xs text-muted-foreground">
 
 
-                Need to create a competition? <a href="/manage/config" className="text-cyan-300 underline">Open Settings</a>
+                Need to create a competition? <a href="/manage/config" className="text-primary underline">Open Settings</a>
 
 
               </div>
@@ -2665,8 +2665,8 @@ const filteredChampionships = useMemo(() => {
                       className={cn(
                         "rounded-lg border px-4 py-2.5 text-sm font-medium transition",
                         teamVenue === venue
-                          ? "border-cyan-400 bg-cyan-400/15 text-cyan-100"
-                          : "border-border/70 bg-card/50 text-muted-foreground hover:border-cyan-400/50 hover:text-white"
+                          ? "border-primary bg-primary/15 text-primary"
+                          : "border-border/70 bg-card/50 text-muted-foreground hover:border-primary/50 hover:text-white"
                       )}
                     >
                       {venue === "home" ? "Home" : "Away"}
@@ -3044,7 +3044,7 @@ const filteredChampionships = useMemo(() => {
                         Select zero, one or several actions in each available phase.
                       </p>
                     </div>
-                    <Badge className="bg-cyan-500/10 text-cyan-100">
+                    <Badge className="bg-primary/10 text-primary">
                       {Object.values(offensiveSequenceActionBySubMoment).filter((ids) => ids.length > 0).length}/
                       {requiredPhaseRows.length} fases
                     </Badge>
@@ -3067,7 +3067,7 @@ const filteredChampionships = useMemo(() => {
                           className="rounded-2xl border border-border/70 bg-gradient-to-b from-slate-900/70 to-slate-950/50 p-3 shadow-[0_16px_32px_rgba(2,6,23,0.4)]"
                         >
                           <div className="mb-2 flex items-center justify-between">
-                            <span className="rounded-md border border-cyan-400/30 bg-cyan-500/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-cyan-200">
+                            <span className="rounded-md border border-primary/30 bg-primary/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-primary">
                               Fase {row.sequenceOrder}
                             </span>
                             <span className="text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
@@ -3097,7 +3097,7 @@ const filteredChampionships = useMemo(() => {
                                       "group rounded-lg border px-2 py-2 text-xs transition",
                                       isSelected
                                         ? "border-emerald-400 bg-emerald-500/12 text-emerald-100"
-                                        : "border-border/50 bg-card/60 text-muted-foreground hover:border-cyan-400/40 hover:text-white"
+                                        : "border-border/50 bg-card/60 text-muted-foreground hover:border-primary/40 hover:text-white"
                                     )}
                                   >
                                     {editingCatalogActionId === action.id ? (
@@ -3215,7 +3215,7 @@ const filteredChampionships = useMemo(() => {
                                     <span className="truncate">{displayFootballTerm(action.name, language)}</span>
                                     <button
                                       type="button"
-                                      className="rounded p-1 text-cyan-200 hover:bg-cyan-500/10"
+                                      className="rounded p-1 text-primary hover:bg-primary/10"
                                       title="Restaurar ação"
                                       onClick={() => void setCatalogActionActive(action.id, true)}
                                     >
@@ -3230,7 +3230,7 @@ const filteredChampionships = useMemo(() => {
                       );})}
                     </div>
                   )}
-                  {actionCatalogMessage && <p className="text-xs text-cyan-200">{actionCatalogMessage}</p>}
+                  {actionCatalogMessage && <p className="text-xs text-primary">{actionCatalogMessage}</p>}
                 </div>
               ) : (
                 <>
@@ -3399,7 +3399,7 @@ const filteredChampionships = useMemo(() => {
                             ))}
                           </div>
                         )}
-                        {actionCatalogMessage && <p className="text-xs text-cyan-200">{actionCatalogMessage}</p>}
+                        {actionCatalogMessage && <p className="text-xs text-primary">{actionCatalogMessage}</p>}
                       </div>
                     )}
                     {selectedActions.length > 0 && (
@@ -4502,7 +4502,7 @@ const filteredChampionships = useMemo(() => {
 
 
 
-          {message && <div className="text-sm text-cyan-300">{message}</div>}
+          {message && <div className="text-sm text-primary">{message}</div>}
 
 
         </CardContent>

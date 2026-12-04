@@ -257,7 +257,7 @@ export function ReportsClient() {
                     <div
                       key={goal.id}
                       className={`w-full rounded-xl border p-3 text-left transition ${
-                        selected ? "border-cyan-300/60 bg-cyan-400/10" : "border-border/60 bg-white/[.02] hover:border-cyan-300/30"
+                        selected ? "border-primary/60 bg-primary/10" : "border-border/60 bg-white/[.02] hover:border-primary/30"
                       }`}
                     >
                       <button type="button" className="w-full text-left" onClick={() => { setSelectedGoalId(goal.id); setPlayAll(false); }}>
@@ -266,13 +266,13 @@ export function ReportsClient() {
                         <Badge>{goal.minute}&apos;</Badge>
                       </div>
                       <div className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
-                        {goal.hasVideo ? <Video className="h-3 w-3 text-cyan-300" /> : <span className="text-amber-200">{t("No video")} ·</span>}
+                        {goal.hasVideo ? <Video className="h-3 w-3 text-primary" /> : <span className="text-amber-200">{t("No video")} ·</span>}
                         <span>{goal.scorerName ?? "—"}</span>
                       </div>
                       <div className="mt-1 text-[11px] text-muted-foreground">
                         {displayFootballTerm(goal.momentName, language)}{goal.subMomentName ? ` · ${displayFootballTerm(goal.subMomentName, language)}` : ""}
                       </div>
-                      <div className="mt-1 text-[10px] text-cyan-200/80">
+                      <div className="mt-1 text-[10px] text-primary/80">
                         {goal.attackDirection === "right_to_left" ? `← ${t("Right to left")}` : `${t("Left to right")} →`}
                       </div>
                       {goal.actions.length > 0 && (
@@ -287,7 +287,7 @@ export function ReportsClient() {
                       </button>
                       <Link
                         href={`/stats/goal/${goal.id}`}
-                        className="mt-2 inline-flex items-center gap-1 text-[11px] font-medium text-cyan-200 hover:text-cyan-100"
+                        className="mt-2 inline-flex items-center gap-1 text-[11px] font-medium text-primary hover:text-primary"
                       >
                         <ExternalLink className="h-3 w-3" /> {t("View details")}
                       </Link>

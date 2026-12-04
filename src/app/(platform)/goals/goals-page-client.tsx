@@ -235,7 +235,7 @@ export function GoalsPageClient() {
                     <span className="font-semibold text-white">{getGoalHeading(goal.goalNumber, goal.id)}</span>
                     <Badge className="bg-slate-700/60 text-slate-50">{goal.scorerName ?? `#${goal.scorerId}`}</Badge>
                   {goal.goalCoordinates && (
-                    <Badge className="bg-cyan-500/10 text-cyan-100">
+                    <Badge className="bg-primary/10 text-primary">
                       ({goal.goalCoordinates.x.toFixed(2)}, {goal.goalCoordinates.y.toFixed(2)})
                     </Badge>
                   )}

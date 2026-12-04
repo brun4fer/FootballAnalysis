@@ -239,9 +239,9 @@ export default function ConfigPage() {
             </div>
           </div>
 
-          {taxonomyMessage && <p className="text-xs text-cyan-200">{taxonomyMessage}</p>}
+          {taxonomyMessage && <p className="text-xs text-primary">{taxonomyMessage}</p>}
           {isSetPieceTaxonomy && (
-            <p className="rounded-lg border border-cyan-400/20 bg-cyan-500/5 px-3 py-2 text-xs text-cyan-100">
+            <p className="rounded-lg border border-primary/20 bg-primary/5 px-3 py-2 text-xs text-primary">
               {t("Main set-piece categories are fixed. Their internal actions can be managed while recording a goal.")}
             </p>
           )}
@@ -272,7 +272,7 @@ export default function ConfigPage() {
                   <span className="min-w-[220px] flex-1 text-sm font-medium text-white">{displayFootballTerm(subMoment.name, language)}</span>
                 )}
                 {!subMoment.isActive && <Badge className="bg-amber-500/10 text-amber-100">{t("Hidden")}</Badge>}
-                {isFixed && <Badge className="bg-cyan-500/10 text-cyan-100">{t("Fixed")}</Badge>}
+                {isFixed && <Badge className="bg-primary/10 text-primary">{t("Fixed")}</Badge>}
                 <Button type="button" variant="ghost" size="sm" onClick={() => moveSubMoment(index, -1)} disabled={index === 0}>
                   ↑
                 </Button>

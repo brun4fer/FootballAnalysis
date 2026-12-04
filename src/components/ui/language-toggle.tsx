@@ -15,7 +15,7 @@ export function LanguageToggle() {
           type="button"
           onClick={() => setLanguage(option)}
           className={`rounded-md px-2 py-1 text-[11px] font-semibold uppercase transition ${
-            language === option ? "bg-cyan-400/15 text-cyan-100" : "text-muted-foreground hover:text-white"
+            language === option ? "bg-primary/15 text-primary" : "text-muted-foreground hover:text-white"
           }`}
           aria-pressed={language === option}
         >

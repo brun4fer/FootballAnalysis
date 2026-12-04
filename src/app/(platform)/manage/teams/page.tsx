@@ -292,7 +292,7 @@ export default function ManageTeamsPage() {
                     <div className="flex items-center gap-2">
                       <Badge>{team.coach || "Treinador por definir"}</Badge>
                       {team.radiographyPdfUrl && (
-                        <a href={team.radiographyPdfUrl} target="_blank" rel="noreferrer" className="text-xs text-cyan-300 underline">
+                        <a href={team.radiographyPdfUrl} target="_blank" rel="noreferrer" className="text-xs text-primary underline">
                           PDF
                         </a>
                       )}

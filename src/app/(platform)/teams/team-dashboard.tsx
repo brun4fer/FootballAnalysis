@@ -469,7 +469,7 @@ export function TeamDashboard({ initialTeams }: { initialTeams: Team[] }) {
               </Card>
 
               <Card
-                className="border-border/60 bg-slate-900/55 cursor-pointer transition hover:border-cyan-400/50 hover:bg-slate-900/70"
+                className="border-border/60 bg-slate-900/55 cursor-pointer transition hover:border-primary/50 hover:bg-slate-900/70"
                 role="button"
                 tabIndex={0}
                 onClick={() => openRankingModal("Top Scorer", scorerRankingItems, "goal", "goals")}
@@ -490,7 +490,7 @@ export function TeamDashboard({ initialTeams }: { initialTeams: Team[] }) {
               </Card>
 
               <Card
-                className="border-border/60 bg-slate-900/55 cursor-pointer transition hover:border-cyan-400/50 hover:bg-slate-900/70"
+                className="border-border/60 bg-slate-900/55 cursor-pointer transition hover:border-primary/50 hover:bg-slate-900/70"
                 role="button"
                 tabIndex={0}
                 onClick={() => openRankingModal("Mais Assists", assistRankingItems, "assist", "assists")}
@@ -511,7 +511,7 @@ export function TeamDashboard({ initialTeams }: { initialTeams: Team[] }) {
               </Card>
 
               <Card
-                className="border-border/60 bg-slate-900/55 cursor-pointer transition hover:border-cyan-400/50 hover:bg-slate-900/70"
+                className="border-border/60 bg-slate-900/55 cursor-pointer transition hover:border-primary/50 hover:bg-slate-900/70"
                 role="button"
                 tabIndex={0}
                 onClick={() =>
@@ -625,7 +625,7 @@ export function TeamDashboard({ initialTeams }: { initialTeams: Team[] }) {
                       <span className="font-medium">{g.scorerName ?? `#${g.scorerId}`}</span>
                       <Badge className="bg-slate-700/60 text-slate-50">vs {g.opponentName ?? "Opponent indefinido"}</Badge>
                       {g.goalCoordinates && (
-                        <Badge className="bg-cyan-500/10 text-cyan-100">
+                        <Badge className="bg-primary/10 text-primary">
                           ({g.goalCoordinates.x.toFixed(2)}, {g.goalCoordinates.y.toFixed(2)})
                         </Badge>
                       )}

@@ -62,7 +62,7 @@ export function RankingModal({
                     className="flex items-start justify-between gap-3 rounded-lg border border-border/60 bg-white/5 px-3 py-2"
                   >
                     <div className="flex min-w-0 flex-1 items-start gap-3">
-                      <span className="w-8 shrink-0 text-center text-xs font-semibold text-cyan-200">#{idx + 1}</span>
+                      <span className="w-8 shrink-0 text-center text-xs font-semibold text-primary">#{idx + 1}</span>
                       <span className="line-clamp-2 min-w-0 text-sm font-medium leading-snug text-white break-words whitespace-normal">
                         {entry.name}
                       </span>
