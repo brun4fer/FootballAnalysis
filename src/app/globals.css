@@ -109,8 +109,16 @@ select option:focus {
 }
 
 html[data-area="our-team"] .glass {
-  border-color: hsl(var(--primary) / 0.3);
-  box-shadow: 0 20px 60px hsla(158, 45%, 10%, 0.35), 0 0 0 1px hsl(var(--primary) / 0.15);
+  background: linear-gradient(135deg, #12362c, #0d211d);
+  border-color: hsl(var(--primary) / 0.45);
+  box-shadow: 0 20px 60px hsla(158, 45%, 10%, 0.35), 0 0 0 1px hsl(var(--primary) / 0.2);
+}
+
+html[data-area="our-team"] .app-header { background-color: rgba(5, 28, 22, 0.94); border-color: hsl(var(--primary) / 0.25); }
+html[data-area="our-team"] .app-sidebar { background-color: rgba(9, 38, 29, 0.9); border-color: hsl(var(--primary) / 0.25); }
+html[data-area="our-team"] body::after {
+  background: radial-gradient(circle at 30% 30%, hsl(var(--primary) / 0.16), transparent 40%),
+    radial-gradient(circle at 70% 20%, rgba(16, 185, 129, 0.12), transparent 35%);
 }
 
 .glow-ring {

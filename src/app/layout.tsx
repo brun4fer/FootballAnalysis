@@ -1,5 +1,5 @@
 import "./globals.css";
-import { ReactNode } from "react";
+import { ReactNode, Suspense } from "react";
 import type { Metadata, Viewport } from "next";
 import { QueryProvider } from "@/components/ui/query-provider";
 import { ServiceWorkerRegister } from "@/components/pwa/service-worker-register";
@@ -46,7 +46,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en-GB" className={font.variable}>
       <body className="bg-background text-foreground">
-        <AreaTheme />
+        <Suspense fallback={null}><AreaTheme /></Suspense>
         <LanguageProvider>
           <GlobalTranslator />
           <ServiceWorkerRegister />
