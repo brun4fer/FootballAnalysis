@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { PlayerPhoto } from "@/components/player-photo";
 import Link from "next/link";
 import { displayFootballTerm } from "@/lib/presentation";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -289,14 +290,7 @@ function TopPlayersCard({
                 <div className="flex min-w-0 flex-1 items-start gap-3">
                   <span className="w-6 shrink-0 text-center text-xs text-muted-foreground">{idx + 1}º</span>
                   <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-full bg-slate-800">
-                    <Image
-                      src={resolveImageSrc(row.photoPath)}
-                      alt={row.name}
-                      fill
-                      sizes="40px"
-                      className="object-cover"
-                      priority={idx === 0}
-                    />
+                    <PlayerPhoto src={row.photoPath} name={row.name} className="h-full w-full" />
                   </div>
                   <span className="line-clamp-2 min-w-0 text-sm font-medium leading-snug text-white break-words whitespace-normal">
                     {row.name}
@@ -372,14 +366,7 @@ function ReferencePlayersCard({ rows }: { rows: PlayerRow[] }) {
                 <span className="w-6 shrink-0 text-center text-xs text-muted-foreground">{idx + 1}º</span>
                 <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-full border border-white/70 bg-white">
                   {row.photoPath ? (
-                    <Image
-                      src={resolveImageSrc(row.photoPath)}
-                      alt={row.name}
-                      fill
-                      sizes="40px"
-                      className="object-cover"
-                      priority={idx === 0}
-                    />
+                    <PlayerPhoto src={row.photoPath} name={row.name} className="h-full w-full" />
                   ) : (
                     <div className="h-full w-full rounded-full bg-white" />
                   )}

@@ -73,7 +73,7 @@ export function FileUpload({ label, accept, value, onChange, helperText, classNa
         // Blob configuration does not yet have a client-upload token.
         if (file.size > SERVER_UPLOAD_LIMIT_BYTES) {
           throw new Error(
-            "The direct upload could not start. Please try again or ask an administrator to check file storage."
+            "The direct upload failed. This file is larger than 4 MB, so the alternative upload is unavailable. Try a smaller JPG or PNG, or ask an administrator to check file storage."
           );
         }
 

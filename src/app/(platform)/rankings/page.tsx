@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
+import { PlayerPhoto } from "@/components/player-photo";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { RankingModal, type RankingModalItem } from "@/components/ui/ranking-modal";
@@ -110,18 +110,7 @@ function RankingCard({
                 <div className="flex min-w-0 flex-1 items-start gap-3">
                   <span className="w-7 shrink-0 text-center text-xs text-muted-foreground">{idx + 1}º</span>
                   <div className="relative h-9 w-9 overflow-hidden rounded-full bg-slate-800">
-                    <Image
-                      src={
-                        (row.emblemPath ||
-                          row.photoPath ||
-                          "/images/default.png") as string
-                      }
-                      alt={row.team ?? row.name}
-                      fill
-                      sizes="36px"
-                      className="object-cover"
-                      priority={idx < 3}
-                    />
+                    <PlayerPhoto src={row.emblemPath || row.photoPath} name={row.team ?? row.name} className="h-full w-full" />
                   </div>
                   <div className="flex min-w-0 flex-1 flex-col">
                     <span className="line-clamp-2 text-sm font-medium leading-snug text-white break-words whitespace-normal">{row.team ?? row.name}</span>
@@ -190,14 +179,7 @@ function TopPlayersCard({
                 <div className="flex min-w-0 flex-1 items-start gap-3">
                   <span className="w-6 shrink-0 text-center text-xs text-muted-foreground">{idx + 1}º</span>
                   <div className="relative h-9 w-9 overflow-hidden rounded-full bg-slate-800">
-                    <Image
-                      src={(row.photoPath || "/images/default.png") as string}
-                      alt={row.name}
-                      fill
-                      sizes="36px"
-                      className="object-cover"
-                      priority={idx === 0}
-                    />
+                    <PlayerPhoto src={row.photoPath} name={row.name} className="h-full w-full" />
                   </div>
                   <div className="flex min-w-0 flex-1 flex-col">
                     <span className="line-clamp-2 text-sm font-medium leading-snug text-white break-words whitespace-normal">{row.name}</span>
